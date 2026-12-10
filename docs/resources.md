@@ -20,6 +20,8 @@
 - [What happens when you start a process on Linux?](https://jvns.ca/blog/2016/10/04/exec-will-eat-your-brain/)
 - [Operating Systems: Three Easy Pieces - Processes](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf)
 - [Beej's Guide to Interprocess Communication](https://beej.us/guide/bgipc/html/)
+- [Greybeard Qualification (Linux Internals) part 1: Process Structure and IPC](https://www.youtube.com/watch?v=5osOHhBWKOQ&list=PLSIUOFhnxEiC3YTdxwqZqgEY5imVL8U8J)
+- [Linux Internals : Interprocess Communication](https://www.youtube.com/watch?v=BU9m45WWqjM)
 
 ## cgroups
 - [Linux cgroup from first principles](https://fzakaria.com/2025/05/26/linux-cgroup-from-first-principles)
@@ -28,12 +30,17 @@
 - [cgroupv2: Linux's new unified control group hierarchy](https://www.youtube.com/watch?v=ikZ8_mRotT4)
 
 ## namespaces
-- [ What's in a Name? - Linux Namespaces ](https://www.youtube.com/watch?v=dunL7EXDRKs)
+- [What's in a Name? - Linux Namespaces](https://www.youtube.com/watch?v=dunL7EXDRKs)
 
 ## shell
 - [Tutorial - Write a Shell in C](https://brennan.io/2015/01/16/write-a-shell-in-c/)
+- [Missing Semester - The Shell](https://www.youtube.com/watch?v=Z56Jmr9Z34Q)
 
 ## zig
 - [Forking is Cool](https://ratfactor.com/zig/forking-is-cool)
 - [zig linux cookbook](https://github.com/godsarmy/zig-linux-cookbook)
 - [Zig Guide Live](https://www.ziglang.in/)
+
+## linux terminals
+- [The TTY Demistified](https://www.linusakesson.net/programming/tty/)
+- [Linux terminals, tty, pty and shell](https://dev.to/napicella/linux-terminals-tty-pty-and-shell-192e)
