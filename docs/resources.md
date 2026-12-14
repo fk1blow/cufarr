@@ -34,7 +34,7 @@
 
 ## shell
 - [Tutorial - Write a Shell in C](https://brennan.io/2015/01/16/write-a-shell-in-c/)
-- [Missing Semester - The Shell](https://www.youtube.com/watch?v=Z56Jmr9Z34Q)
+- [Lecture 1: Course Overview + The Shell (2020) ](https://www.youtube.com/watch?v=Z56Jmr9Z34Q)
 
 ## zig
 - [Forking is Cool](https://ratfactor.com/zig/forking-is-cool)
